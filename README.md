@@ -1,5 +1,7 @@
 # UniPublisher MCP
 
+[![santiago0071/unipublisher-mcp MCP server](https://glama.ai/mcp/servers/santiago0071/unipublisher-mcp/badges/score.svg)](https://glama.ai/mcp/servers/santiago0071/unipublisher-mcp)
+
 Let AI agents such as Claude Desktop and Cursor ask **[UniPublisher](https://unipublisher.app/en/)** to save drafts or publish articles to your channels — with you approving every request in the desktop app.
 
 > **The MCP server is built into the UniPublisher desktop app.**
