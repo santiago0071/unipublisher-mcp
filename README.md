@@ -102,7 +102,7 @@ Generate one `requestId` (8–100 characters: letters, digits, `-`, `_`) per int
 
 ## Channels
 
-UniPublisher connects to 17 channels: WeChat Official Accounts, Xueqiu, Zhihu, Weibo, Eastmoney, Tiger Brokers, CSDN, Binance Square, Odaily, PANews, Jinse, Foresight News, X, Substack, Telegram, WordPress and LinkedIn.
+UniPublisher connects to 19 channels: WeChat Official Accounts, Xueqiu, Zhihu, Weibo, Eastmoney, Tiger Brokers, CSDN, Xitu Juejin, Binance Square, Odaily, PANews, Jinse, Foresight News, X, Threads, Substack, Telegram, WordPress and LinkedIn.
 
 What an agent can actually use is whatever `list_supported_channels` returns: the channels you authorized, minus those that cannot be automated.
 
